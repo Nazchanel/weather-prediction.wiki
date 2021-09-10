@@ -1,1 +1,1 @@
-This project was made by Eshan and Joseph for the 9 week AI Bootcamp during the summer of 2021. Finish date: 7/18/21
+This project was made by Eshan and Iniyan for the 9 week AI Bootcamp during the summer of 2021. Finish date: 7/18/21
